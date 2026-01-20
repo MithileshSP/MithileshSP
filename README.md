@@ -120,5 +120,7 @@ I'm always excited to connect with fellow developers, open-source enthusiasts, o
 <!-- [![Portfolio](https://img.shields.io/badge/Portfolio-black?logo=githubpages&logoColor=white)](<ADD_YOUR_PORTFOLIO_LINK>) -->
 
 ---
+## 🟢 Current Streak
 
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=MithileshSP)](https://git.io/streak-stats)
 > ⚡ *“The best way to learn is to build. The best way to grow is to share.”*
