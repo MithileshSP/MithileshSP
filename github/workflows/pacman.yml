@@ -1,4 +1,4 @@
-name: Generate Snake Animation
+name: Generate Pac-Man Contribution Graph
 
 on:
   schedule:
@@ -16,13 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake from contribution graph
-        uses: Platane/snk/svg-only@v3
+      - name: Generate Pac-Man graph
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
