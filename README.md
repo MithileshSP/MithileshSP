@@ -42,24 +42,7 @@ const mithilesh = {
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,py,c,cpp,java,go&theme=dark" alt="languages" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,mui,vite&theme=dark" alt="frontend" />
-
-**Backend and Mobile**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="backend" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-
-**Tools and AI**
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark" alt="tools" />
-<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-7B68EE?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
+<img src="./assets/tech-stack.svg" alt="Tech stack terminal" width="100%" />
 
 </div>
 
@@ -117,7 +100,11 @@ const mithilesh = {
 
 <br/><br/>
 
-<img width="95%" src="https://ghchart.rshah.org/2c5364/MithileshSP" alt="Contribution calendar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/github-snake.svg" width="100%" />
+</picture>
 
 </div>
 
