@@ -105,7 +105,7 @@ const mithilesh = {
 | 🔴 🟡 🟢 &nbsp;&nbsp; mithilesh@prod-01: ~/commits — htop |
 |:---:|
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MithileshSP&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&area_color=39d353&hide_border=true&custom_title=commits_total" alt="Commit load graph" width="100%" />
+<img src="https://ghchart.rshah.org/39d353/MithileshSP" alt="Commit heatmap" width="100%" />
 
 ```bash
   CPU [||||||||||||||||||||||||||        72%]   building
