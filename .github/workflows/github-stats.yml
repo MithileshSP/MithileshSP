@@ -1,30 +1,24 @@
-name: Generate Pac-Man Contribution Graph
 
+name: Update GitHub stats
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "30 */6 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
-
+    paths: ["scripts/github_stats.py", ".github/workflows/github-stats.yml"]
 permissions:
   contents: write
-
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
-      - name: Generate Pac-Man graph
-        uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
-
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
+      - uses: actions/checkout@v4
+      - run: python scripts/github_stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg
+          git diff --cached --quiet || (git commit -m "Update GitHub stats" && git push)

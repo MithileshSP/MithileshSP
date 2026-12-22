@@ -92,19 +92,7 @@ const mithilesh = {
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/MithileshSP?label=Followers&style=for-the-badge&logo=github&color=2c5364" alt="Followers" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=MithileshSP&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man eating my contributions while ghosts chase him" src="https://raw.githubusercontent.com/MithileshSP/MithileshSP/output/pacman-contribution-graph.svg" width="100%" />
-</picture>
+<img src="./assets/github-stats.svg" alt="GitHub stats: activity, heatmap, monthly contributions and rank" width="100%" />
 
 </div>
 
